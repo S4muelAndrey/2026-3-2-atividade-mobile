@@ -14,7 +14,7 @@
 
 - **Aluno**: Samuel Andrey Teixeira Rigo
 - **GitHub**: [https://github.com/S4muelAndrey](https://github.com/S4muelAndrey)
-- **LinkedIn**: _(pendente — adicionar link do perfil)_
+- **LinkedIn**: [https://www.linkedin.com/in/samuel-andrey-1302a5452/](https://www.linkedin.com/in/samuel-andrey-1302a5452/)
 
 ### Frontend mobile no navegador
 
