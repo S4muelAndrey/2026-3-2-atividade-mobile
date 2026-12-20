@@ -12,14 +12,16 @@
 ---
 ## Relato da atividade
 
-Nome do aluno e seu link do linkedin e github
+- **Aluno**: Samuel Andrey Teixeira Rigo
+- **GitHub**: [https://github.com/S4muelAndrey](https://github.com/S4muelAndrey)
+- **LinkedIn**: _(pendente — adicionar link do perfil)_
 
 ### Frontend mobile no navegador
 
-> Publica aqui o print da aplicação react native no navegador
+![Aplicação React Native (Expo) rodando no navegador](screenshots/navegador.png)
 
 ### Frontend mobile no celular
 
-> Publica aqui o print da aplicação react native no celular
+> Pendente: abrir o projeto em [`web/`](web/) no celular usando o aplicativo Expo Go (`npx expo start --tunnel`), salvar a captura em `screenshots/celular.png` e atualizar esta seção.
 
 ---
